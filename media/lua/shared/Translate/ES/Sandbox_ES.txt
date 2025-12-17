@@ -1,0 +1,10 @@
+Sandbox_ES = {
+    Sandbox_AutoMsg_Enabled = "Activar Mensajes Automáticos",
+    Sandbox_AutoMsg_Enabled_Tooltip = "Activa o desactiva el sistema de anuncios automáticos en el chat.",
+    Sandbox_AutoMsg_Interval = "Intervalo (Minutos)",
+    Sandbox_AutoMsg_Interval_Tooltip = "Tiempo (en minutos reales) que pasa entre cada mensaje.",
+    Sandbox_AutoMsg_Random = "Mensajes Aleatorios",
+    Sandbox_AutoMsg_Random_Tooltip = "Si se activa, los mensajes se mostrarán al azar. Si se desactiva, seguirán el orden de la lista.",
+    Sandbox_AutoMsg_List = "Lista de Mensajes",
+    Sandbox_AutoMsg_List_Tooltip = "Escribe aquí los mensajes separados por punto y coma (;). Ejemplo: Hola;Bienvenido;Discord",
+}
